@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" fill="none">
+  <circle cx="512" cy="512" r="484" stroke="#C9A24B" stroke-width="16"/>
+  <rect x="432" y="248" width="160" height="360" rx="80" stroke="#C9A24B" stroke-width="16"/>
+  <g stroke="#C9A24B" stroke-width="16" stroke-linecap="round">
+    <line x1="472" y1="388" x2="552" y2="468"/>
+    <line x1="552" y1="388" x2="472" y2="468"/>
+  </g>
+  <g stroke="#C9A24B" stroke-width="16" stroke-linecap="round">
+    <line x1="512" y1="668" x2="512" y2="768"/>
+    <line x1="352" y1="718" x2="672" y2="718"/>
+  </g>
+  <text x="512" y="822" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="72" letter-spacing="4" fill="#C9A24B">BEAUTY ACADEMY</text>
+</svg>
